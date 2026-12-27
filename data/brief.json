@@ -1,0 +1,138 @@
+{
+  "edition_date": "2026-12-27",
+  "edition_label": "Sunday, December 27, 2026",
+  "updated_at": "2026-12-27T21:32:44.856486+07:00",
+  "timezone": "Asia/Ho_Chi_Minh (ICT, UTC+7)",
+  "ai_polished": false,
+  "total_stories": 12,
+  "topics": [
+    {
+      "id": "ai",
+      "title": "AI & Frontier",
+      "subtitle": "Models, agents, research & practical breakthroughs",
+      "accent": "#2563eb",
+      "stories": [
+        {
+          "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+          "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+          "source": "TechCrunch AI",
+          "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+          "published_at": "2026-12-27T04:30:32+07:00",
+          "rank": 1
+        },
+        {
+          "title": "Jensen Huang and the dark side of the founder myth",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+          "source": "The Verge AI",
+          "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to…",
+          "published_at": "2026-12-26T09:00:37+07:00",
+          "rank": 2
+        },
+        {
+          "title": "AI is giving people an extreme case of future shock",
+          "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+          "source": "MIT Tech Review",
+          "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling…",
+          "published_at": "2026-12-24T17:00:00+07:00",
+          "rank": 3
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "title": "Technology",
+      "subtitle": "Software, hardware, platforms & engineering shifts",
+      "accent": "#0f766e",
+      "stories": [
+        {
+          "title": "It’s a tough time for influencers",
+          "url": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/",
+          "source": "TechCrunch",
+          "summary": "There’s been a sharp downturn in the financial prospects for most influencers.",
+          "published_at": "2026-12-27T03:56:38+07:00",
+          "rank": 1
+        },
+        {
+          "title": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
+          "url": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
+          "source": "The Verge",
+          "summary": "I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta's head of Instagram, was the author of the post. He and his friends, it said, had been working on a \"dialed\"…",
+          "published_at": "2026-12-25T04:52:25+07:00",
+          "rank": 2
+        },
+        {
+          "title": "PBS station learned “important lessons” after losing access to 50TB of data",
+          "url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
+          "source": "Ars Technica",
+          "summary": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
+          "published_at": "2026-12-19T05:55:08+07:00",
+          "rank": 3
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "title": "Markets & Macro",
+      "subtitle": "Global equities, rates, commodities & economy",
+      "accent": "#b45309",
+      "stories": [
+        {
+          "title": "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
+          "url": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
+          "source": "CNBC Economy",
+          "summary": "South Korea’s AI boom reshaped chip workers’ pay, drew students to semiconductor degrees and brought AI into public services and pop culture.",
+          "published_at": "2026-12-24T13:41:17+07:00",
+          "rank": 1
+        },
+        {
+          "title": "From market rout to rally: How we navigated Wall Street's wild week in stocks",
+          "url": "https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html",
+          "source": "CNBC Markets",
+          "summary": "Last week's volatility reinforced the value of maintaining ample cash and having the discipline to deploy it when others are selling.",
+          "published_at": "2026-12-20T01:19:58+07:00",
+          "rank": 2
+        },
+        {
+          "title": "Jobless claims fall to lowest level since mid-May",
+          "url": "https://www.marketwatch.com/story/jobless-claims-fall-to-lowest-level-since-mid-may-bda58e3b?mod=mw_rss_marketpulse",
+          "source": "MarketWatch",
+          "summary": "Latest coverage from MarketWatch. Click through or save the link to Antigravity for a full deep read.",
+          "published_at": "2025-07-03T19:36:00+07:00",
+          "rank": 3
+        }
+      ]
+    },
+    {
+      "id": "trends",
+      "title": "Emerging Trends",
+      "subtitle": "Rising ideas, startups, culture & future signals",
+      "accent": "#7c3aed",
+      "stories": [
+        {
+          "title": "The Dream of Cold Fusion Is Trying to Rise From the Dead",
+          "url": "https://www.wired.com/story/can-the-dream-of-cold-fusion-return-from-the-dead/",
+          "source": "Wired",
+          "summary": "Scientific scandal killed the brief promise of cold fusion, but some physicists are reviving the idea as they search for new fundamental laws of nature.",
+          "published_at": "2026-12-27T18:30:00+07:00",
+          "rank": 1
+        },
+        {
+          "title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
+          "url": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/",
+          "source": "TechCrunch Startups",
+          "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the auto/transportation and space Startup Battlefield 200 selectees, along with a note on what makes them special.",
+          "published_at": "2026-12-26T23:00:00+07:00",
+          "rank": 2
+        },
+        {
+          "title": "Tiny trackers are unlocking the lives of insects",
+          "url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
+          "source": "MIT Tech Review",
+          "summary": "In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, and finally in southeastern Ohio.…",
+          "published_at": "2026-12-25T17:00:00+07:00",
+          "rank": 3
+        }
+      ]
+    }
+  ]
+}
