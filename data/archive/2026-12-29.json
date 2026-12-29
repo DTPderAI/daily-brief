@@ -1,0 +1,138 @@
+{
+  "edition_date": "2026-12-29",
+  "edition_label": "Tuesday, December 29, 2026",
+  "updated_at": "2026-12-29T12:16:20.133687+07:00",
+  "timezone": "Asia/Ho_Chi_Minh (ICT, UTC+7)",
+  "ai_polished": false,
+  "total_stories": 12,
+  "topics": [
+    {
+      "id": "ai",
+      "title": "AI & Frontier",
+      "subtitle": "Models, agents, research & practical breakthroughs",
+      "accent": "#2563eb",
+      "stories": [
+        {
+          "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+          "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+          "source": "TechCrunch AI",
+          "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+          "published_at": "2026-12-29T05:30:28+07:00",
+          "rank": 1
+        },
+        {
+          "title": "I’m ready to hand my inbox over to AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+          "source": "The Verge AI",
+          "summary": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chore that's rarely…",
+          "published_at": "2026-12-28T23:33:04+07:00",
+          "rank": 2
+        },
+        {
+          "title": "AI is giving people an extreme case of future shock",
+          "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+          "source": "MIT Tech Review",
+          "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling…",
+          "published_at": "2026-12-24T17:00:00+07:00",
+          "rank": 3
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "title": "Technology",
+      "subtitle": "Software, hardware, platforms & engineering shifts",
+      "accent": "#0f766e",
+      "stories": [
+        {
+          "title": "Can a word-guessing game keep AI under control?",
+          "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+          "source": "TechCrunch",
+          "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+          "published_at": "2026-12-29T04:27:00+07:00",
+          "rank": 1
+        },
+        {
+          "title": "The Apple Watch Series 12 is back to its best price ahead of the new year",
+          "url": "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale",
+          "source": "The Verge",
+          "summary": "If you didn’t get the Apple Watch you were hoping for this Christmas, you can still treat yourself to one for considerably less ahead of the new year. Right now, Amazon, Best Buy, and Target are once again selling the 42mm, GPS-enabled…",
+          "published_at": "2026-12-29T00:16:06+07:00",
+          "rank": 2
+        },
+        {
+          "title": "2026 was the year that AI changed security forever",
+          "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+          "source": "Ars Technica",
+          "summary": "The good, the bad, and the hype of AI's role in today's security regimens.",
+          "published_at": "2026-12-28T20:00:38+07:00",
+          "rank": 3
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "title": "Markets & Macro",
+      "subtitle": "Global equities, rates, commodities & economy",
+      "accent": "#b45309",
+      "stories": [
+        {
+          "title": "From a Kospi boom to K-pop AI: How the technology reshaped South Korea in 2026",
+          "url": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
+          "source": "CNBC Economy",
+          "summary": "South Korea’s AI boom reshaped chip workers’ pay, drew students to semiconductor degrees and brought AI into public services and pop culture.",
+          "published_at": "2026-12-28T10:51:54+07:00",
+          "rank": 1
+        },
+        {
+          "title": "From market rout to rally: How we navigated Wall Street's wild week in stocks",
+          "url": "https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html",
+          "source": "CNBC Markets",
+          "summary": "Last week's volatility reinforced the value of maintaining ample cash and having the discipline to deploy it when others are selling.",
+          "published_at": "2026-12-20T01:19:58+07:00",
+          "rank": 2
+        },
+        {
+          "title": "Jobless claims fall to lowest level since mid-May",
+          "url": "https://www.marketwatch.com/story/jobless-claims-fall-to-lowest-level-since-mid-may-bda58e3b?mod=mw_rss_marketpulse",
+          "source": "MarketWatch",
+          "summary": "Latest coverage from MarketWatch. Click through or save the link to Antigravity for a full deep read.",
+          "published_at": "2025-07-03T19:36:00+07:00",
+          "rank": 3
+        }
+      ]
+    },
+    {
+      "id": "trends",
+      "title": "Emerging Trends",
+      "subtitle": "Rising ideas, startups, culture & future signals",
+      "accent": "#7c3aed",
+      "stories": [
+        {
+          "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+          "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+          "source": "TechCrunch Startups",
+          "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+          "published_at": "2026-12-29T03:33:01+07:00",
+          "rank": 1
+        },
+        {
+          "title": "The Truth About Cuba’s ‘Dangerous’ Drone Program",
+          "url": "https://www.wired.com/story/the-truth-about-cubas-dangerous-drone-program/",
+          "source": "Wired",
+          "summary": "Experts say images shared by the Trump administration show UAVs with limited capabilities and ranges—including what appears to be a $200 hobbyist drone from China.",
+          "published_at": "2026-12-29T03:11:43+07:00",
+          "rank": 2
+        },
+        {
+          "title": "This invisible light could make indoor air safer",
+          "url": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
+          "source": "MIT Tech Review",
+          "summary": "Hitching a ride on a microscopic respiratory particle, an influenza virus ventures from an infected person’s lungs. Before anyone else breathes it in, an air filter might capture it, ventilation might carry it outside, or—if new…",
+          "published_at": "2026-12-28T17:00:00+07:00",
+          "rank": 3
+        }
+      ]
+    }
+  ]
+}
