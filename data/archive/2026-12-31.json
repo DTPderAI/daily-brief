@@ -1,0 +1,138 @@
+{
+  "edition_date": "2026-12-31",
+  "edition_label": "Thursday, December 31, 2026",
+  "updated_at": "2026-12-31T11:18:52.973025+07:00",
+  "timezone": "Asia/Ho_Chi_Minh (ICT, UTC+7)",
+  "ai_polished": false,
+  "total_stories": 12,
+  "topics": [
+    {
+      "id": "ai",
+      "title": "AI & Frontier",
+      "subtitle": "Models, agents, research & practical breakthroughs",
+      "accent": "#2563eb",
+      "stories": [
+        {
+          "title": "Claude’s office suite is a logical step toward workplace slopification",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+          "source": "The Verge AI",
+          "summary": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery…",
+          "published_at": "2026-12-30T23:07:27+07:00",
+          "rank": 1
+        },
+        {
+          "title": "How to get the AI pop-ups in your Google Docs to go away",
+          "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+          "source": "TechCrunch AI",
+          "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+          "published_at": "2026-12-30T22:27:00+07:00",
+          "rank": 2
+        },
+        {
+          "title": "AI is giving people an extreme case of future shock",
+          "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+          "source": "MIT Tech Review",
+          "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling…",
+          "published_at": "2026-12-24T17:00:00+07:00",
+          "rank": 3
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "title": "Technology",
+      "subtitle": "Software, hardware, platforms & engineering shifts",
+      "accent": "#0f766e",
+      "stories": [
+        {
+          "title": "The EPA won’t pull the plug on its online archive just yet",
+          "url": "https://www.theverge.com/policy/1063798/epa-web-archive-delay",
+          "source": "The Verge",
+          "summary": "After initially setting a December 31st deadline to shutter its searchable web archive , the Environmental Protection Agency (EPA) now says it's going to keep the repository of tens of thousands of historical records alive for now. Dozens…",
+          "published_at": "2026-12-31T05:59:07+07:00",
+          "rank": 1
+        },
+        {
+          "title": "Is Kalshi stacked against the little guy?",
+          "url": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/",
+          "source": "TechCrunch",
+          "summary": "Kalshi says everyone gets a fair shake, but a Wall Street Journal investigation suggests some players have a big edge.",
+          "published_at": "2026-12-31T01:49:46+07:00",
+          "rank": 2
+        },
+        {
+          "title": "2026 was the year that AI changed security forever",
+          "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+          "source": "Ars Technica",
+          "summary": "The good, the bad, and the hype of AI's role in today's security regimens.",
+          "published_at": "2026-12-28T20:00:38+07:00",
+          "rank": 3
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "title": "Markets & Macro",
+      "subtitle": "Global equities, rates, commodities & economy",
+      "accent": "#b45309",
+      "stories": [
+        {
+          "title": "China's factory activity contracts for a third straight month",
+          "url": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html",
+          "source": "CNBC Economy",
+          "summary": "The non-manufacturing PMI came in at 50, compared with 49.7 in November, snapping two straight months of contraction.",
+          "published_at": "2026-12-31T09:42:53+07:00",
+          "rank": 1
+        },
+        {
+          "title": "From market rout to rally: How we navigated Wall Street's wild week in stocks",
+          "url": "https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html",
+          "source": "CNBC Markets",
+          "summary": "Last week's volatility reinforced the value of maintaining ample cash and having the discipline to deploy it when others are selling.",
+          "published_at": "2026-12-20T01:19:58+07:00",
+          "rank": 2
+        },
+        {
+          "title": "Jobless claims fall to lowest level since mid-May",
+          "url": "https://www.marketwatch.com/story/jobless-claims-fall-to-lowest-level-since-mid-may-bda58e3b?mod=mw_rss_marketpulse",
+          "source": "MarketWatch",
+          "summary": "Latest coverage from MarketWatch. Click through or save the link to Antigravity for a full deep read.",
+          "published_at": "2025-07-03T19:36:00+07:00",
+          "rank": 3
+        }
+      ]
+    },
+    {
+      "id": "trends",
+      "title": "Emerging Trends",
+      "subtitle": "Rising ideas, startups, culture & future signals",
+      "accent": "#7c3aed",
+      "stories": [
+        {
+          "title": "NIST – Cryptographic Algorithm Transitions",
+          "url": "https://csrc.nist.gov/projects/crypto-transitions",
+          "source": "Hacker News Best",
+          "summary": "https://csrc.nist.gov/projects/crypto-transitions https://news.ycombinator.com/item?id=51125724",
+          "published_at": "2026-12-31T05:47:32+07:00",
+          "rank": 1
+        },
+        {
+          "title": "The 21 top fintech, proptech, smart cities startups from Disrupt Startup Battlefield",
+          "url": "https://techcrunch.com/2026/12/30/the-21-top-fintech-proptech-smart-cities-startups-from-disrupt-startup-battlefield/",
+          "source": "TechCrunch Startups",
+          "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the 21 fintech, proptech, smart cities Startup Battlefield 200 selectees, along with a note on what makes them special.",
+          "published_at": "2026-12-30T22:00:00+07:00",
+          "rank": 2
+        },
+        {
+          "title": "Best Vacuum for Pet Hair (2026): Cordless, Handheld, Robot",
+          "url": "https://www.wired.com/story/best-pet-hair-vacuums/",
+          "source": "Wired",
+          "summary": "Cordless, handheld, robot, and traditional—we tested them all to find the best vacuum for fur.",
+          "published_at": "2026-12-30T18:30:00+07:00",
+          "rank": 3
+        }
+      ]
+    }
+  ]
+}
