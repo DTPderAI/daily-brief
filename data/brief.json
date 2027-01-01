@@ -1,7 +1,7 @@
 {
-  "edition_date": "2026-12-31",
-  "edition_label": "Thursday, December 31, 2026",
-  "updated_at": "2026-12-31T11:18:52.973025+07:00",
+  "edition_date": "2027-01-01",
+  "edition_label": "Friday, January 01, 2027",
+  "updated_at": "2027-01-01T11:37:51.622604+07:00",
   "timezone": "Asia/Ho_Chi_Minh (ICT, UTC+7)",
   "ai_polished": false,
   "total_stories": 12,
@@ -13,27 +13,27 @@
       "accent": "#2563eb",
       "stories": [
         {
-          "title": "Claude’s office suite is a logical step toward workplace slopification",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+          "title": "2026’s biggest power play",
+          "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
           "source": "The Verge AI",
-          "summary": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery…",
-          "published_at": "2026-12-30T23:07:27+07:00",
+          "summary": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to…",
+          "published_at": "2027-01-01T05:50:12+07:00",
           "rank": 1
         },
         {
-          "title": "How to get the AI pop-ups in your Google Docs to go away",
-          "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+          "title": "AI is coming up with math that even experts find strange",
+          "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
           "source": "TechCrunch AI",
-          "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
-          "published_at": "2026-12-30T22:27:00+07:00",
+          "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+          "published_at": "2027-01-01T02:27:58+07:00",
           "rank": 2
         },
         {
-          "title": "AI is giving people an extreme case of future shock",
-          "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
-          "source": "MIT Tech Review",
-          "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling…",
-          "published_at": "2026-12-24T17:00:00+07:00",
+          "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+          "url": "https://huggingface.co/blog/agentic-resource-discovery",
+          "source": "Hugging Face",
+          "summary": "Latest coverage from Hugging Face. Click through or save the link to Antigravity for a full deep read.",
+          "published_at": "2026-12-30T07:00:00+07:00",
           "rank": 3
         }
       ]
@@ -45,19 +45,19 @@
       "accent": "#0f766e",
       "stories": [
         {
-          "title": "The EPA won’t pull the plug on its online archive just yet",
-          "url": "https://www.theverge.com/policy/1063798/epa-web-archive-delay",
-          "source": "The Verge",
-          "summary": "After initially setting a December 31st deadline to shutter its searchable web archive , the Environmental Protection Agency (EPA) now says it's going to keep the repository of tens of thousands of historical records alive for now. Dozens…",
-          "published_at": "2026-12-31T05:59:07+07:00",
+          "title": "The government squeezes in one more startup stake before 2027",
+          "url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/",
+          "source": "TechCrunch",
+          "summary": "The FAA is already paying this AI startup to help untangle air traffic, and now it has a shot at owning up to 10% of it, too.",
+          "published_at": "2027-01-01T07:27:13+07:00",
           "rank": 1
         },
         {
-          "title": "Is Kalshi stacked against the little guy?",
-          "url": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/",
-          "source": "TechCrunch",
-          "summary": "Kalshi says everyone gets a fair shake, but a Wall Street Journal investigation suggests some players have a big edge.",
-          "published_at": "2026-12-31T01:49:46+07:00",
+          "title": "What made California storms bad enough to postpone the Rose Parade",
+          "url": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year",
+          "source": "The Verge",
+          "summary": "California is reeling from unrelenting rain with a series of storms battering the state through New Years' Day. With the National Weather Service (NWS) forecasting \"extreme rainfall amounts potentially bring[ing] life-threathening flash…",
+          "published_at": "2027-01-01T02:24:54+07:00",
           "rank": 2
         },
         {
@@ -109,27 +109,27 @@
       "accent": "#7c3aed",
       "stories": [
         {
-          "title": "NIST – Cryptographic Algorithm Transitions",
-          "url": "https://csrc.nist.gov/projects/crypto-transitions",
+          "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
+          "url": "https://news.ycombinator.com/item?id=51139671",
           "source": "Hacker News Best",
-          "summary": "https://csrc.nist.gov/projects/crypto-transitions https://news.ycombinator.com/item?id=51125724",
-          "published_at": "2026-12-31T05:47:32+07:00",
+          "summary": "Suddenly Opus 5.5 is aggressively checking licenses and refuses to violate any licenses. For example it refuses to touch minimax h3 since its license states its not allowed in the USA. I removed any potential steering that might be causing…",
+          "published_at": "2027-01-01T05:33:02+07:00",
           "rank": 1
         },
         {
-          "title": "The 21 top fintech, proptech, smart cities startups from Disrupt Startup Battlefield",
-          "url": "https://techcrunch.com/2026/12/30/the-21-top-fintech-proptech-smart-cities-startups-from-disrupt-startup-battlefield/",
+          "title": "Nearly 190 new unicorns were minted in 2026 — here they are",
+          "url": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/",
           "source": "TechCrunch Startups",
-          "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the 21 fintech, proptech, smart cities Startup Battlefield 200 selectees, along with a note on what makes them special.",
-          "published_at": "2026-12-30T22:00:00+07:00",
+          "summary": "In 2026, AI ignited an investor frenzy, with more startups achieving unicorn status every month. Here's the full list of startups that were minted as unicorns this year.",
+          "published_at": "2026-12-31T23:00:00+07:00",
           "rank": 2
         },
         {
-          "title": "Best Vacuum for Pet Hair (2026): Cordless, Handheld, Robot",
-          "url": "https://www.wired.com/story/best-pet-hair-vacuums/",
+          "title": "6 App Settings I Changed for a Better New Year",
+          "url": "https://www.wired.com/story/6-app-settings-i-changed-for-a-better-new-year/",
           "source": "Wired",
-          "summary": "Cordless, handheld, robot, and traditional—we tested them all to find the best vacuum for fur.",
-          "published_at": "2026-12-30T18:30:00+07:00",
+          "summary": "You don’t have to ditch your phone to fix your relationship with it. Start by resetting your feeds and muting the noise.",
+          "published_at": "2026-12-31T19:00:00+07:00",
           "rank": 3
         }
       ]
