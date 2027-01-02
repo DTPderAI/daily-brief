@@ -1,0 +1,138 @@
+{
+  "edition_date": "2027-01-02",
+  "edition_label": "Saturday, January 02, 2027",
+  "updated_at": "2027-01-02T11:01:43.205959+07:00",
+  "timezone": "Asia/Ho_Chi_Minh (ICT, UTC+7)",
+  "ai_polished": false,
+  "total_stories": 12,
+  "topics": [
+    {
+      "id": "ai",
+      "title": "AI & Frontier",
+      "subtitle": "Models, agents, research & practical breakthroughs",
+      "accent": "#2563eb",
+      "stories": [
+        {
+          "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+          "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+          "source": "The Verge AI",
+          "summary": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually…",
+          "published_at": "2027-01-02T04:55:18+07:00",
+          "rank": 1
+        },
+        {
+          "title": "How to regain control of your feed if you’re sticking with social media",
+          "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+          "source": "TechCrunch AI",
+          "summary": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+          "published_at": "2027-01-02T01:00:00+07:00",
+          "rank": 2
+        },
+        {
+          "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+          "url": "https://huggingface.co/blog/agentic-resource-discovery",
+          "source": "Hugging Face",
+          "summary": "Latest coverage from Hugging Face. Click through or save the link to Antigravity for a full deep read.",
+          "published_at": "2026-12-31T07:00:00+07:00",
+          "rank": 3
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "title": "Technology",
+      "subtitle": "Software, hardware, platforms & engineering shifts",
+      "accent": "#0f766e",
+      "stories": [
+        {
+          "title": "Stewart Brand has died",
+          "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
+          "source": "Hacker News",
+          "summary": "https://unwall.app/www.nytimes.com/2027/01/01/us/stewart-bra... , https://archive.ph/U14RQ https://news.ycombinator.com/item?id=51155532",
+          "published_at": "2027-01-02T09:42:33+07:00",
+          "rank": 1
+        },
+        {
+          "title": "Google raises Pixel 11 prices by up to $350",
+          "url": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
+          "source": "The Verge",
+          "summary": "Google has raised prices across its Pixel 11 lineup, with the 512GB model going from $1,019 to $1,099, as spotted earlier by Tom's Guide and Droid Life. The price increases impact the Pixel 11 Pro models the most, as the price of the base…",
+          "published_at": "2027-01-02T01:03:32+07:00",
+          "rank": 2
+        },
+        {
+          "title": "SPACs are back, and robot makers are lining up to use them",
+          "url": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/",
+          "source": "TechCrunch",
+          "summary": "Mergers with special purpose acquisition companies were a favored route to the public markets in 2026.",
+          "published_at": "2027-01-02T00:00:00+07:00",
+          "rank": 3
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "title": "Markets & Macro",
+      "subtitle": "Global equities, rates, commodities & economy",
+      "accent": "#b45309",
+      "stories": [
+        {
+          "title": "China's factory activity contracts for a third straight month",
+          "url": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html",
+          "source": "CNBC Economy",
+          "summary": "The non-manufacturing PMI came in at 50, compared with 49.7 in November, snapping two straight months of contraction.",
+          "published_at": "2026-12-31T09:42:53+07:00",
+          "rank": 1
+        },
+        {
+          "title": "From market rout to rally: How we navigated Wall Street's wild week in stocks",
+          "url": "https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html",
+          "source": "CNBC Markets",
+          "summary": "Last week's volatility reinforced the value of maintaining ample cash and having the discipline to deploy it when others are selling.",
+          "published_at": "2026-12-20T01:19:58+07:00",
+          "rank": 2
+        },
+        {
+          "title": "Jobless claims fall to lowest level since mid-May",
+          "url": "https://www.marketwatch.com/story/jobless-claims-fall-to-lowest-level-since-mid-may-bda58e3b?mod=mw_rss_marketpulse",
+          "source": "MarketWatch",
+          "summary": "Latest coverage from MarketWatch. Click through or save the link to Antigravity for a full deep read.",
+          "published_at": "2025-07-03T19:36:00+07:00",
+          "rank": 3
+        }
+      ]
+    },
+    {
+      "id": "trends",
+      "title": "Emerging Trends",
+      "subtitle": "Rising ideas, startups, culture & future signals",
+      "accent": "#7c3aed",
+      "stories": [
+        {
+          "title": "Best Humidifier for Home, Travel & More (2026)",
+          "url": "https://www.wired.com/story/best-humidifiers/",
+          "source": "Wired",
+          "summary": "From a quiet-looking bedroom pick to a warm-mist model for cold nights, these are the humidifiers I’d use again.",
+          "published_at": "2027-01-01T18:34:00+07:00",
+          "rank": 1
+        },
+        {
+          "title": "Nearly 190 new unicorns were minted in 2026 — here they are",
+          "url": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/",
+          "source": "TechCrunch Startups",
+          "summary": "In 2026, AI ignited an investor frenzy, with more startups achieving unicorn status every month. Here's the full list of startups that were minted as unicorns this year.",
+          "published_at": "2026-12-31T23:00:00+07:00",
+          "rank": 2
+        },
+        {
+          "title": "Best Portable Blenders of 2027: Ninja, Nutribullet",
+          "url": "https://www.wired.com/story/best-portable-blenders-2027/",
+          "source": "Wired",
+          "summary": "We tested eight cordless blenders on protein shakes, frozen fruit, and picnic margaritas. Only one turned ice cubes into fluffy snow without a running start.",
+          "published_at": "2027-01-01T18:09:00+07:00",
+          "rank": 3
+        }
+      ]
+    }
+  ]
+}
